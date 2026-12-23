@@ -1,0 +1,26 @@
+﻿# ---- 数据：体积大、可复现，不入库（见 data/README.md） ----
+data/*
+!data/README.md
+outputs/
+
+# ---- Python ----
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+
+# ---- IDE ----
+.idea/
+.vscode/
+
+# ---- 过程文件：一次性脚本、备份、日志 ----
+notebooks/_*
+docs/_*
+*.bak*
+*.log
+*.err
+
+# ---- 个人笔记（不属于项目内容） ----
+docs/工作约定.md
+docs/范例_决策表.md
+
